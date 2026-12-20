@@ -77,6 +77,8 @@ et D3 (aides d'État TAM). Le site est **publiable tel quel** (avec sa bannière
     datation en cascade (dateConvention → période de versement → référence de décision).
   - *Jaune budgétaire* (nouveau connecteur) : versements État 2023 par bénéficiaire, avec code
     programme — 112 698 lignes valides, 11,77 Md€. Rotation de millésime annuelle à prévoir.
+    2026-12-20 : ajout du PLF 2027 (versements 2025, DJEPVA sur data.education.gouv.fr, 132 660 lignes,
+    10,50 Md€) à côté du PLF 2025 ; PLF 2026 (versements 2024) non publié en données.
   - *PAC* : rien d'exploitable sur data.gouv → API MicroStrategy du portail de reporting ASP (session
     anonyme validée), 1,3 M lignes EF 2025. Personnes physiques exclues par liste de formes juridiques
     (conservateur). Rotation annuelle des identifiants de cube à prévoir.
